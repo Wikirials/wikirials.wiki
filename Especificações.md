@@ -1,25 +1,36 @@
-Tutoriais públicos e privados online
+##  Criação/Partilha de Tutoriais
+ - Creation of private tutorials
 
-Criar,
+It is more focused on the business context (within a group of users )
 
-Visualizar tutorial,
+- Creation of public tutorials
 
-Comentar, 
+Are tutorials that any user can query / comment
 
-Pesquisar, 
+- Be able to create video tutorials, tutorials (text only) , mix the 2 (text + video) or even
 
-Classificar,
+tutorial with external link
 
-Partilhar, 
+- Attach documentation with possibility of OCR
 
-Fazer Download
+- Help suggestions when creating / editing ( tutorial a tutorial )
+## Existing tutorials query
+- Search by themes , titles, tutorial type, keywords
 
-Criar grupos privados
+- Allows Login with Facebook and sharing the respective tutorial (for public tutorials )
 
-Chat geral e chat de grupos privados
+- Live Chat general and particular themes ( channel created by the user)
 
-Aceder ao chat geral do site
+- Comments for users logged in
 
-Criar chats privados,
+- Evaluation systems based on 'likes'
 
-Criar chats de grupos privados
+- Print / construction formatted PDF or video ( export PDF )
+
+- Zone applications and tutorials suggestions
+
+- Have a rating of tutorials / users
+
+
+![](https://drive.google.com/open?id=0B1ae0AGdYEriYlhhZEdNZWdnd3M)
+![](blob:https%3A//drive.google.com/ad9973c3-631b-4a68-a86d-6c301bbb9a1d)
