@@ -5,4 +5,5 @@ Nesta primeira aula fizemos as seguintes tarefas:
  3. planeamento do projecto;
  4. reconstrução das wireframes do projecto;
  5. instalação e configuração do GitHub;
+Tentamos instalar e configurar o GitHub tudo para estar pronto para ser utilizado nas proximas aulas, tivemos uma certa dificuldade a configurar porque nunca u utilizamos e era a primeira vez que estavamos a utilizar.
  
