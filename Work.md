@@ -6,4 +6,8 @@ Nesta primeira aula fizemos as seguintes tarefas:
  4. reconstrução das wireframes do projecto;
  5. instalação e configuração do GitHub;
 Tentamos instalar e configurar o GitHub tudo para estar pronto para ser utilizado nas proximas aulas, tivemos uma certa dificuldade a configurar porque nunca u utilizamos e era a primeira vez que estavamos a utilizar.
+
+# Aula 37/38
+Neste aula criamos a base de dados e criamos alguma tabelas, continuação do planeamento do projeto e criação das paginas html. Começamos a fazer as paginas directamente no visual studio, mas por sugestão do professor para utilizarmos o brackets que era mais facil. Depois da base de dados e das paginas html feitas importava directamente para a Bd.
+
  
