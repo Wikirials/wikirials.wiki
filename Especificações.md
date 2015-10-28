@@ -1,36 +1,55 @@
+# 
 ##  Criação/Partilha de Tutoriais
- - Creation of private tutorials
+ 
+###  - Criação de tutoriais privados 
 
-It is more focused on the business context (within a group of users )
+Sendo mais focado no contexto empresarial (dentro de um grupo de utilizadores)
 
-- Creation of public tutorials
+ - Criação de tutoriais públicos 
+ São tutoriais que qualquer utilizador pode consultar/comentar
+ - Ser capaz de criar vídeo tutoriais, tutoriais (só texto), mistura dos 2 (texto + vídeo) ou até 
+ tutorial com link externo 
+ - Anexar documentação com possibilidade de OCR
+ - Sugestões de ajuda durante a criação/edição (tutorial de um tutorial)
 
-Are tutorials that any user can query / comment
+## Consulta de Tutoriais existentes
+ -  Pesquisar por temas, títulos, tipo de tutorial, keywords
+ - Permite Login com Facebook  e partilha do respetivo tutorial (para tutoriais públicos)
+ - Live Chat geral e para temas em particular (canal criado pelo utilizador)
+ - Comentários para utilizadores com login efetuado
+ - Sistemas de avaliação baseado em 'likes'
+ - Impressão/construção formatada para PDF ou vídeo (exportação em PDF)
+ - Zona de pedidos e sugestões de tutoriais
+ - Ter um rating de tutoriais/utilizadores
 
-- Be able to create video tutorials, tutorials (text only) , mix the 2 (text + video) or even
+Vários tipos de rating (Badges): 
+ .Mais visto 
+ .Mais 'likes' 
+ .Mais tutoriais
 
-tutorial with external link
-
-- Attach documentation with possibility of OCR
-
-- Help suggestions when creating / editing ( tutorial a tutorial )
-## Existing tutorials query
-- Search by themes , titles, tutorial type, keywords
-
-- Allows Login with Facebook and sharing the respective tutorial (for public tutorials )
-
-- Live Chat general and particular themes ( channel created by the user)
-
-- Comments for users logged in
-
-- Evaluation systems based on 'likes'
-
-- Print / construction formatted PDF or video ( export PDF )
-
-- Zone applications and tutorials suggestions
-
-- Have a rating of tutorials / users
+## Utilizadores
+ - Perfil único
+ - Permissões/Roles 
+ - Administrador de um 'espaço' privado ser capaz de editar/eliminar tutoriais existentes
+ - Utilizadores serem capazes de editar/eliminar os seus próprios tutoriais
+ - Ter um portefólio onde pode guardar os tutoriais do seu interesse
+ - Ser capaz de tornar um portefólio público ou ser capaz de o partilhar com outros utilizadores
+ - Sistema de notificações para categorias em específico
 
 
-![](https://drive.google.com/open?id=0B1ae0AGdYEriYlhhZEdNZWdnd3M)
-![](blob:https%3A//drive.google.com/ad9973c3-631b-4a68-a86d-6c301bbb9a1d)
+#Funcionalidades                              
+
+## Tutoriais públicos e privados online
+ -Criar
+ -Visualizar tutorial
+ -Comentar
+ -Pesquisar 
+ -Classificar
+ -Partilhar
+ -Fazer Download
+ -Criar grupos privados
+
+## Chat geral e chat de grupos privados
+ -Aceder ao chat geral do site
+ -Criar chats privados
+ -criar chats de grupos privados
