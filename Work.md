@@ -10,4 +10,9 @@ Tentamos instalar e configurar o GitHub tudo para estar pronto para ser utilizad
 # Aula 37/38
 Neste aula criamos a base de dados e criamos alguma tabelas, continuação do planeamento do projeto e criação das paginas html. Começamos a fazer as paginas directamente no visual studio, mas por sugestão do professor para utilizarmos o brackets que era mais facil. Depois da base de dados e das paginas html feitas importava directamente para a Bd.
 
+# Aula 39/40
+Criação de formulários.
+
+# Aula 41/42
+
  
