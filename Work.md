@@ -19,5 +19,8 @@ Criação de paginas grupo e chat.
 # Aula 43/44
 Criação Admnistrador de grupo e do canal chat.
 
-
- 
+# Aula 45/46
+ Alterações ao CRUD do tutorial;
+ Adicionar novas páginas;
+ Ligações entre páginas;
+ Upload de imagens para a bd e continuação de trabalhar no identady
