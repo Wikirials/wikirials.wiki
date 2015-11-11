@@ -14,5 +14,10 @@ Neste aula criamos a base de dados e criamos alguma tabelas, continuação do pl
 Criação de formulários.
 
 # Aula 41/42
+Criação de paginas grupo e chat.
+
+# Aula 43/44
+Criação Admnistrador de grupo e do canal chat.
+
 
  
