@@ -24,3 +24,7 @@ Criação Admnistrador de grupo e do canal chat.
  Adicionar novas páginas;
  Ligações entre páginas;
  Upload de imagens para a bd e continuação de trabalhar no identady
+
+# Aula 47/48
+Tivemos problemas com a base de dados;
+Tivemos também tivemos problemas com a internet. 
