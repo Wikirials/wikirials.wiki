@@ -28,4 +28,10 @@ Criação Admnistrador de grupo e do canal chat.
 # Aula 47/48
 Tivemos problemas com a base de dados;
 Tivemos também tivemos problemas com a internet.
-Instalamos em alguns portáteis o o visual studio 2015 para ver se resolver o problema ficava resolvido
+Instalamos em alguns portáteis o visual studio 2015 para ver se resolver o problema ficava resolvido
+
+# Aula 49/50
+O problema que tivemos na aula passada com a base de dados ficou resolvida com a instalação do visual studio 2015.
+
+# Aula 51/52
+Aplicação da materia que demos de java script.
