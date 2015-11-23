@@ -35,3 +35,5 @@ O problema que tivemos na aula passada com a base de dados ficou resolvida com a
 
 # Aula 51/52
 Aplicação da materia que demos de java script.
+Tentamos fazer login através da conta do facebook, pesquisamos no google e encontramos um site que diz como fazer. Seguimos todos os passos que estavam descritos e não conseguimos.
+Site: http://www.asp.net/mvc/overview/security/create-an-aspnet-mvc-5-app-with-facebook-and-google-oauth2-and-openid-sign-on 
